@@ -27,4 +27,5 @@ preferred-citation:
       given-names: "Ardra E."
   journal: "Physics Letters B"
   year: 2026
-  notes: "Accepted; article 141248."
+  start: "141248"
+  doi: "10.1016/j.physletb.2026.141248"
