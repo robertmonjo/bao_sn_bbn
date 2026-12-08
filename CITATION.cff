@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper and this repository."
+title: "Coasting cosmology compatible with BAO and nucleosynthesis: HMG reproduction pipeline"
+abstract: "Self-contained pipeline reproducing the figures and Table 1 of the paper fitting the hyperconical coasting universe (a(t) proportional to t) to DESI DR1 BAO, Pantheon+ SNe Ia, and primordial nucleosynthesis, with a two-parameter running projection index alpha(z) that reproduces the helium fraction Y_p and the D/H ratio."
+type: software
+authors:
+  - family-names: Monjo
+    given-names: Robert
+    affiliation: "CUNEF Universidad, Madrid, Spain"
+  - family-names: Sasi
+    given-names: "Ardra E."
+    affiliation: "School of Pure and Applied Physics, Mahatma Gandhi University, Kottayam, Kerala, India"
+license: MIT
+repository-code: "https://github.com/robertmonjo/bao_sn_bbn"
+keywords:
+  - coasting cosmology
+  - modified gravity
+  - baryon acoustic oscillations
+  - big bang nucleosynthesis
+preferred-citation:
+  type: article
+  title: "Coasting cosmology compatible with BAO and nucleosynthesis"
+  authors:
+    - family-names: Monjo
+      given-names: Robert
+    - family-names: Sasi
+      given-names: "Ardra E."
+  journal: "Physics Letters B"
+  year: 2026
+  notes: "Accepted; article 141248."

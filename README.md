@@ -1,6 +1,6 @@
 # Coasting cosmology compatible with BAO and nucleosynthesis
 
-Reproducibility repository for the paper submitted to *Physics Letters B*.
+Reproducibility repository for the paper accepted in *Physics Letters B* (2026; article 141248).
 
 The hyperconical universe (coasting expansion $a(t)\propto t$) is fitted to
 DESI DR1 BAO, Pantheon+ SNe Ia, and primordial nucleosynthesis observations.
